@@ -1,26 +1,19 @@
 import java.util.*;
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-    
-        int [] ans=new int[2];
-        int i;
-        HashMap<Integer,Integer> h1=new HashMap<>();
-        for(i=0;i<nums.length;i++){
-           
-                int dif=target-nums[i];
-                var value=h1.get(dif);
-                if(value!=null){
-                    ans[0]=value;
-                    ans[1]=i;
-                    return ans;
-
-                }
-                h1.put(nums[i],i);
-            }
-        
-        return ans;
-            }
-
+     int i=0,j=nums.length-1;
+     while(i<j){
+        if((nums[i]+nums[j])==target){
+            return new int[]{i,j};
+        }
+       j--;
+       if(i==j){
+        i++;
+        j=nums.length-1;
+       }
+     }
+       return new int [] {};
+    }
 }
         
 
