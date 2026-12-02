@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nirosha053/leet-code--10-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Nirosha053/leet-code--10-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/Nirosha053/leet-code--10-problems/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/Nirosha053/leet-code--10-problems/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Nirosha053/leet-code--10-problems/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/Nirosha053/leet-code--10-problems/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/Nirosha053/leet-code--10-problems/tree/master/0242-valid-anagram) |
