@@ -1,15 +1,36 @@
 class Solution {
     public boolean isPalindrome(String s) {
-        s=s.replaceAll("[^a-zA-Z0-9]","").toLowerCase();
-        char [] a= s.toCharArray();
-        char[] b=a;
-        char[] c=new char[a.length];
-        int j=0;
-        for(int i=a.length-1;i>=0;i--){
-            c[j]=a[i];
+        char[] raw = s.toCharArray();
+        char[] clean = new char[raw.length];
+        int n = 0;
+
+        // 1. Keep only alphanumeric characters and convert uppercase to lowercase manually
+        for (int i = 0; i < raw.length; i++) {
+            char ch = raw[i];
+            if (ch >= 'A' && ch <= 'Z') {
+                clean[n] = (char) (ch + ('a' - 'A'));
+                n++;
+            } else if ((ch >= 'a' && ch <= 'z') || (ch >= '0' && ch <= '9')) {
+                clean[n] = ch;
+                n++;
+            }
+        }
+
+        // 2. Build the reversed array manually
+        char[] reversed = new char[n];
+        int j = 0;
+        for (int i = n - 1; i >= 0; i--) {
+            reversed[j] = clean[i];
             j++;
         }
-        if(Arrays.equals(c,b)){ return true;}
-        return false;
+
+        // 3. Compare element by element instead of Arrays.equals
+        for (int i = 0; i < n; i++) {
+            if (clean[i] != reversed[i]) {
+                return false;
+            }
+        }
+
+        return true;
     }
 }
